@@ -10,6 +10,7 @@
 We store a single JSON-serializable object representing the khata state.
 Example shape:
 ```json
+
 {
   "customers": [
     {
